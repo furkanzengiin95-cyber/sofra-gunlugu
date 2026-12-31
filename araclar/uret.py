@@ -43,7 +43,7 @@ for i,r in old.items():
     if i not in seen:out.append('|'.join(r[:7]+['','i','G','','']));print('KORUNDU',i)
 s=s[:b]+'\n'.join(out)+s[e:]
 GJ=json.loads((A/'gorsel.json').read_text(encoding='utf8')) if (A/'gorsel.json').exists() else {}
-im=[g for g in GJ if (A.parent/'gorsel'/(g+'.webp')).exists()];assert all(g in seen for g in im),set(im)-seen
+im=[g for g in GJ if (A.parent/"gorsel"/(g+".webp")).exists()];assert all(g in seen or g in old for g in im),set(im)-seen-set(old)
 ev={'evhyumurta':'hyumurta','evsahan':'sahan','evtahinmuz':'muz','evkurumeyve':'kincir','evmercimek':'mercimek','evtavuk':'ftavuk','evpilav':'pilav'}
 s=re.sub(r"const IM=new Set\('[^']*'\.split\(' '\)\),IA=\{[^}]*\}",lambda _:"const IM=new Set('%s'.split(' ')),IA=%s"%(' '.join(im),json.dumps(ev,separators=(',',':'))),s,count=1)
 html.write_text(s,encoding='utf8')
