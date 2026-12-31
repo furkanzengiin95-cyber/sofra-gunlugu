@@ -1,0 +1,274 @@
+# kimlik|ad|porsiyon|gram|etiket|kategori|eş anlamlı|=USDA no  veya  porsiyondaki malzeme gramları (çiğ)
+mercimek|Mercimek çorbası|1 kase|250|lg+|c|kirmizi mercimek corbasi,suzme mercimek|kmercimek 32, sogan 15, havuc 10, un 3, yag 5, salca 3
+ezogelin|Ezogelin çorbası|1 kase|250|lg+|c||kmercimek 22, bulgur 6, pirinc 5, sogan 15, salca 7, yag 5
+yayla|Yayla çorbası|1 kase|250|sgy|c|yogurt corbasi|yogurt 90, pirinc 12, un 5, yumurta 8, tereyag 5
+tarhana|Tarhana çorbası|1 kase|250|sg|c||un 18, yogurt 15, salca 5, domates 10, sogan 5, tereyag 5
+domatesc|Domates çorbası|1 kase|250|sg|c||domates 150, salca 8, un 7, tereyag 5, sut 40, kasar 5
+tavukc|Tavuk suyu çorba|1 kase|250|tg|c|sehriyeli tavuk corbasi|tavukgogus 35, makarna 10, havuc 10, tereyag 3
+iskembe|İşkembe çorbası|1 kase|250|esg|c||un 7, tereyag 6, yumurta 5, yogurt 10, iskembe 70
+sehriye|Domatesli şehriye çorbası|1 kase|250|g|c||makarna 18, salca 7, domates 30, yag 5
+mantarc|Kremalı mantar çorbası|1 kase|250|sg|c||mantar 70, un 7, tereyag 6, sut 80, krema 8
+brokolic|Brokoli çorbası|1 kase|250|s+|c||brokoli 90, patates 40, sogan 15, yag 5, sut 30
+kabakc|Balkabağı çorbası|1 kase|250|s|c|kabak corbasi|balkabagi 160, patates 25, sogan 15, tereyag 5, krema 6
+sebzec|Sebze çorbası|1 kase|250|+|c||patates 45, havuc 30, kabak 40, sogan 15, bezelye 15, yag 5
+dugun|Düğün çorbası|1 kase|250|esgy|c||danaetpismis 28, un 9, tereyag 7, yogurt 25, yumurta 7
+kurufasulye|Kuru fasulye|1 tabak|250|l+|l|kuru fasulye yemegi|fasulye 60, sogan 20, salca 8, biber 10, yag 9
+efasulye|Etli kuru fasulye|1 tabak|270|le|l||fasulye 55, danaetpismis 30, sogan 20, salca 8, yag 8
+nohut|Nohut yemeği|1 tabak|250|l+|l|nohut|nohut 58, sogan 20, salca 8, yag 8
+barbunya|Zeytinyağlı barbunya|1 tabak|250|l+|l|barbunya pilaki|barbunya 55, havuc 20, patates 20, sogan 20, domates 25, yag 10
+ymercimek|Yeşil mercimek yemeği|1 tabak|250|l+|l||ymercimek 55, sogan 20, salca 8, makarna 5, yag 8
+bezelye|Bezelye yemeği|1 tabak|250|+|l|zeytinyagli bezelye|bezelye 150, patates 40, havuc 30, sogan 20, yag 9
+fasulyepilaki|Fasulye pilaki|1 tabak|200|l+|l||fasulye 45, havuc 25, patates 20, sogan 20, yag 10
+tazefasulye|Zeytinyağlı taze fasulye|1 tabak|220|+|s|taze fasulye|fasulyetaze 170, domates 50, sogan 25, yag 9
+etlitaze|Etli taze fasulye|1 tabak|250|e|s||fasulyetaze 160, danaetpismis 40, domates 50, sogan 20, yag 8
+ispanak|Ispanak yemeği|1 tabak|220|+|s|pirincli ispanak|ispanak 220, pirinc 8, sogan 25, salca 5, yag 9
+kispanak|Kıymalı ıspanak|1 tabak|240|e|s||ispanak 210, kiyma 35, pirinc 8, sogan 25, salca 5, yag 5
+yispanak|Yumurtalı ıspanak|1 tabak|230|y+|s||ispanak 200, yumurta 50, sogan 25, yag 9
+bamya|Bamya|1 tabak|220|+|s||bamya 150, domates 60, sogan 25, yag 9
+kabak|Kabak yemeği|1 tabak|220|+|s||kabak 200, domates 40, sogan 25, pirinc 5, yag 9
+pirasa|Zeytinyağlı pırasa|1 tabak|220|+|s||pirasa 150, havuc 30, pirinc 8, yag 9
+kereviz|Zeytinyağlı kereviz|1 tabak|220|+|s||kereviz 150, havuc 25, patates 25, sogan 20, yag 9
+enginar|Zeytinyağlı enginar|1 tabak|200|+|s||enginar 100, bezelye 25, havuc 25, patates 25, yag 9
+lahana|Kapuska|1 tabak|240|e|s|lahana yemegi|lahana 200, kiyma 30, bulgur 8, sogan 20, salca 6, yag 5
+semizotu|Semizotu yemeği|1 tabak|220|+|s||semizotu 200, pirinc 8, sogan 25, domates 30, yag 9
+karnabahar|Fırın karnabahar|1 tabak|200|+|s||karnabahar 230, yag 9
+karnakiz|Karnabahar kızartması|1 tabak|200|gy|s||karnabahar 170, un 20, yumurta 25, yag 18
+turlu|Türlü|1 tabak|250|+|s|sebze yemegi,firin sebze|patlican 60, kabak 50, patates 50, biber 25, fasulyetaze 30, domates 50, sogan 15, yag 10
+imam|İmam bayıldı|1 adet|250||s||patlican 220, sogan 50, domates 40, biber 15, yag 20
+karniyarik|Karnıyarık|1 adet|250|e|e||patlican 200, kiyma 50, sogan 25, domates 35, biber 10, yag 14
+musakka|Musakka|1 tabak|270|e|e|patlican musakka|patlican 180, kiyma 55, sogan 25, domates 50, salca 5, yag 14
+saksuka|Şakşuka|1 tabak|200||s||patlican 120, kabak 40, biber 30, patates 30, domates 50, yag 18
+mucver|Fırın kabak mücveri|3 adet|180|gys|s|mucver|kabak 130, un 20, yumurta 35, beyazpeynir 20, yag 6
+tmucver|Kabak mücveri (kızartma)|3 adet|180|gys|s|kizarmis mucver|kabak 130, un 22, yumurta 35, beyazpeynir 20, yag 17
+kizartma|Karışık sebze kızartması|1 tabak|200||s|patlican biber kizartmasi|patlican 100, kabak 60, biber 50, patates 60, yag 25
+sarma|Zeytinyağlı yaprak sarma|5 adet|150||s|yaprak sarma,dolma|yaprak 45, pirinc 25, sogan 25, yag 10
+etsarma|Etli yaprak sarma|6 adet|190|e|e||yaprak 50, kiyma 45, pirinc 18, sogan 15, salca 4, yag 4
+lahanasarma|Etli lahana sarması|5 adet|250|e|e||lahana 150, kiyma 45, pirinc 22, sogan 15, salca 6, yag 5
+etlidolma|Etli biber dolması|2 adet|280|e|e|biber dolmasi|biber 130, kiyma 50, pirinc 25, sogan 25, salca 6, yag 5
+zydolma|Zeytinyağlı biber dolması|2 adet|260||s||biber 130, pirinc 40, sogan 40, yag 12
+kofte|Izgara köfte|5 adet|115|eg|e|kofte|kiyma 118, ekmek 12, sogan 15, yumurta 8, yag 0
+izmirkofte|İzmir köfte|1 tabak|280|eg|e|salcali kofte|kiyma 95, ekmek 10, patates 110, domates 50, salca 8, yag 9
+sulukofte|Sulu köfte|1 tabak|300|eg|e|terbiyeli kofte,eksili kofte|kiyma 70, pirinc 12, patates 50, havuc 20, un 5, salca 5, yag 5
+kadinbudu|Kadınbudu köfte|3 adet|170|egy|e||kiyma 85, pirinc 15, yumurta 30, un 10, sogan 20, yag 13
+iclikofte|İçli köfte (kızartma)|2 adet|160|egk|e||bulgur 50, irmik 10, kiyma 40, sogan 30, ceviz 6, yag 12
+cigkofte|Çiğ köfte (etsiz)|1 dürüm|200|g|h|cig kofte durum|bulgur 40, salca 15, sogan 10, yag 6, yufka 45, marul 20
+adana|Adana kebap|1 porsiyon|250|eg|e|urfa kebap,kebap|kuzukiyma 130, pide 45, sogan 40, domates 40
+sote|Et sote|1 tabak|220|e|e|dana sote|danaetpismis 100, biber 40, domates 50, sogan 30, yag 9
+haslama|Et haşlama|1 tabak|300|e|e||danaetpismis 100, patates 90, havuc 50, sogan 20
+tasebabi|Tas kebabı|1 tabak|270|e|e|etli patates yemegi|danaetpismis 85, patates 100, havuc 25, sogan 30, salca 6, yag 7
+patkiyma|Kıymalı patates yemeği|1 tabak|270|e|e||patates 190, kiyma 45, sogan 25, salca 6, yag 6
+begendi|Hünkârbeğendi|1 tabak|300|esg|e|hunkar begendi|danaetpismis 80, patlican 150, sut 60, un 8, tereyag 9, kasar 10, domates 30
+guvec|Etli sebzeli güveç|1 tabak|300|e|e|et guvec|danaetpismis 75, patlican 60, patates 50, kabak 40, domates 60, biber 25, yag 8
+kavurma|Et kavurma|1 porsiyon|120|e|e||danaetpismis 115, tereyag 8
+kuzutandir|Kuzu tandır|1 porsiyon|150|e|e||=172485
+pirzola|Kuzu pirzola|3 adet (kemiksiz 110 g)|110|e|e||=2705906
+biftek|Izgara dana biftek|1 porsiyon|150|e|e|antrikot|=174702
+ciger|Ciğer tava|1 porsiyon|150|eg|e|arnavut cigeri|ciger 130, un 10, yag 9
+sucukizg|Izgara sucuk|5 dilim|50|e|e|sucuk|=2706171
+tavukizg|Izgara tavuk göğsü|1 porsiyon|150|t+|t|tavuk izgara|=171477
+tavukbut|Fırında tavuk but|1 adet (kemiksiz 115 g)|115|t|t|tavuk but|=173625
+incik|Fırında derisiz tavuk incik|2 adet (kemiksiz 90 g)|90|t+|t|tavuk baget|=172376
+kanat|Tavuk kanat|6 adet (kemiksiz 130 g)|130|t|t|izgara kanat|=173630
+tavuksote|Tavuk sote|1 tabak|250|t+|t||tavukgogus 150, biber 40, domates 50, sogan 30, yag 9
+ftavuk|Fırında sebzeli patatesli tavuk|1 tabak|350|t+|t|firin tavuk|tavukbut 170, patates 130, havuc 25, biber 25, domates 40, sogan 20, yag 9
+tavukkori|Kremalı köri soslu tavuk|1 tabak|250|ts|t||tavukgogus 150, krema 35, sogan 25, yag 7
+schnitzel|Tavuk şnitzel|1 adet|160|tgy|t|snitzel|tavukgogus 125, un 10, ekmek 20, yumurta 20, yag 14
+nugget|Tavuk nugget|6 adet|100|tg|t||=2706092
+hindi|Hindi göğsü|1 porsiyon|150|+|t||=171496
+balik|Izgara veya fırın balık|1 porsiyon|180|b+|b|levrek,cipura,izgara balik|=173694
+somon|Izgara somon|1 porsiyon|150|b+|b|somon balik|=175168
+uskumru|Uskumru|1 porsiyon|130|b|b||=175120
+alabalik|Alabalık|1 adet|180|b+|b||=173718
+hamsi|Hamsi tava|1 porsiyon|150|bg|b|hamsi kizartma|hamsi 150, un 18, yag 14
+fhamsi|Fırında hamsi|1 porsiyon|180|b+|b|hamsi bugulama|hamsi 200, domates 40, sogan 20, yag 7
+ton|Ton balığı (süzülmüş)|1 kutu|110|b+|b||=175158
+karides|Karides güveç|1 porsiyon|220|sb|b|karides|karideshas 120, domates 60, mantar 30, biber 20, kasar 15, tereyag 9
+kalamar|Kalamar tava|1 porsiyon|130|gb|b||=171982
+doner|Et döner dürüm|1 adet|260|eg|h|durum doner|kuzu 100, yufka 85, domates 35, sogan 20, marul 15, yag 5
+tavukd|Tavuk döner dürüm|1 adet|260|tg|h||tavukbutpismis 105, yufka 85, domates 35, marul 15, mayonez 8, yag 4
+porsdoner|Et döner (porsiyon)|1 porsiyon (sade)|150|e|h|yaprak doner|=172485
+lahmacun|Lahmacun|1 adet|140|eg|h||un 48, kiyma 32, sogan 25, domates 25, biber 10, yag 4
+pide|Kıymalı pide|1 porsiyon|280|eg|h|kiymali pide|un 130, kiyma 75, sogan 30, domates 30, tereyag 7
+kpide|Kaşarlı pide|1 porsiyon|260|sg|h||un 130, kasar 75, tereyag 8
+iskender|İskender|1 porsiyon|420|esg|h||kuzu 140, pide 90, yogurt 100, domates 50, salca 8, tereyag 18
+beyti|Beyti sarma|1 porsiyon|350|esg|h||kuzukiyma 140, yufka 70, yogurt 80, domates 40, salca 8, tereyag 10
+kofteekmek|Yarım ekmek köfte|1 adet|270|eg|h|kofte ekmek|kiyma 115, ekmek 115, domates 35, sogan 20, yag 0
+tantuni|Tantuni dürüm|1 adet|230|eg|h||danaetpismis 80, yufka 80, domates 35, sogan 25, yag 10
+kumpir|Kumpir|1 adet|450|s|h||patates 330, tereyag 20, kasar 45, mayonez 15, bezelye 20, havuc 20
+manti|Mantı (yoğurtlu)|1 tabak|330|esg|h|yogurtlu manti|un 75, kiyma 45, sogan 15, yogurt 120, tereyag 9, salca 4
+pilav|Pirinç pilavı|1 tabak|180||h|sade pilav,pirinc|pirinc 60, tereyag 7
+sehriyepilav|Şehriyeli pirinç pilavı|1 tabak|180|g|h|sehriyeli pilav|pirinc 52, makarna 9, tereyag 8
+nohutpilav|Nohutlu pilav|1 tabak|220|l|h||pirinc 55, nohut 16, tereyag 8
+tavukpilav|Tavuklu pilav|1 tabak|250|t|h||pirinc 58, tavukpismis 60, nohut 8, tereyag 8
+icpilav|İç pilav|1 tabak|190||h||pirinc 55, uzumkuru 7, badem 6, sogan 15, tereyag 9
+bulgur|Bulgur pilavı|1 tabak|200|g+|h||bulgur 55, sogan 20, domates 25, biber 10, yag 8
+makarna|Makarna|1 tabak|220|g|h|sade makarna,salcali makarna|makarna 80, yag 7, salca 5
+kmakarna|Kıymalı makarna|1 tabak|280|eg|h|bolonez makarna|makarna 75, kiyma 50, domates 40, salca 6, sogan 15, yag 5
+pmakarna|Peynirli makarna|1 tabak|240|sg|h||makarna 78, beyazpeynir 40, tereyag 7
+kremamakarna|Kremalı mantarlı makarna|1 tabak|280|sg|h||makarna 75, krema 45, mantar 60, kasar 10, yag 5
+fmakarna|Fırın makarna|1 dilim|230|sgy|h||makarna 60, sut 90, un 7, yumurta 20, kasar 25, tereyag 9
+eriste|Cevizli erişte|1 tabak|200|gk|h||makarna 70, ceviz 12, tereyag 9
+kisir|Kısır|1 tabak|200|g+|m||bulgur 50, salca 12, sogan 20, maydanoz 15, domates 25, yag 11
+patates|Patates kızartması|1 porsiyon|115||h|parmak patates|=170721
+fpatates|Fırın patates|1 orta boy|180|+|h||patates 200, yag 4
+haspatates|Haşlanmış patates|1 orta boy|150|+|h||patates 150
+pure|Patates püresi|1 porsiyon|200|s|h||patates 170, sut 40, tereyag 8
+ekmek|Beyaz ekmek|1 dilim|30|g|h|ekmek|=2707598
+tamekmek|Tam buğday ekmeği|1 dilim|30|g+|h|kepekli ekmek|=172688
+cavdar|Çavdar ekmeği|1 dilim|30|g+|h||=172684
+bazlama|Bazlama|1 adet|130|g|h||un 85, yogurt 15, yag 2
+lavas|Lavaş|1 adet|60|g|h||=174915
+misirekmek|Mısır ekmeği|1 dilim|60||h||=2707810
+simit|Simit|1 adet|110|gm|k||un 80, susam 9, pekmez 4
+acma|Açma|1 adet|90|gsy|k||un 55, tereyag 8, yag 5, sut 15, seker 4, yumurta 5
+pogaca|Peynirli poğaça|1 adet|80|gsy|k||un 42, tereyag 6, yag 6, yogurt 8, beyazpeynir 12, yumurta 4
+borek|Peynirli börek|1 dilim|130|gsy|k|tepsi boregi|yufka 60, beyazpeynir 25, sut 20, yumurta 12, yag 9
+kborek|Kıymalı börek|1 dilim|130|gsye|k||yufka 60, kiyma 35, sogan 15, sut 20, yumurta 10, yag 7
+ispborek|Ispanaklı börek|1 dilim|140|gsy|k||yufka 58, ispanak 50, beyazpeynir 12, sut 20, yumurta 12, yag 9
+patborek|Patatesli börek|1 dilim|140|gsy|k||yufka 58, patates 55, sogan 10, sut 20, yumurta 10, yag 8
+sborek|Su böreği|1 dilim|160|gsy|k||un 55, yumurta 25, beyazpeynir 35, tereyag 12
+sigara|Sigara böreği (kızartma)|3 adet|90|gs|k||yufka 45, beyazpeynir 25, yag 11
+gozleme|Peynirli gözleme|1 adet|220|gs|k||un 95, beyazpeynir 45, tereyag 8
+pgozleme|Patatesli gözleme|1 adet|240|gs|k||un 95, patates 80, sogan 15, tereyag 9
+igozleme|Ispanaklı gözleme|1 adet|240|gs|k||un 95, ispanak 60, beyazpeynir 20, tereyag 8
+tost|Kaşarlı tost|1 adet|130|gs|k||ekmek 75, kasar 40, tereyag 5
+karisiktost|Karışık tost|1 adet|160|gse|k|kasarli sucuklu tost|ekmek 85, kasar 35, sucuk 25, tereyag 5
+hyumurta|Haşlanmış yumurta|1 adet|50|y+|k||=173424
+sahan|Sahanda yumurta|2 adet|105|ys|k|yagda yumurta|yumurta 100, tereyag 8
+omlet|İki yumurtalı omlet|1 adet|115|y+|k|sade omlet|yumurta 100, yag 6, sut 10
+pomlet|Peynirli omlet|1 adet|140|ys+|k||yumurta 100, beyazpeynir 30, tereyag 6
+menemen|Menemen|1 tabak|250|y+|k||yumurta 100, domates 130, biber 50, yag 9
+sucuklu|Sucuklu yumurta|1 porsiyon|150|ye|k||yumurta 100, sucuk 50, tereyag 4
+cilbir|Çılbır|1 porsiyon|250|ys+|k||yumurta 100, yogurt 130, tereyag 9
+pankek|Pankek|2 adet|80|gsy|k|krep|=2708304
+bpeynir|Beyaz peynir|1 dilim|30|s|p|peynir|=173420
+kasar|Kaşar peyniri|1 dilim|30|s|p|kasar|=170850
+lor|Lor peyniri|1 porsiyon|100|s+|p||KAL 100 14 0
+labne|Labne|1 yemek kaşığı|25|s|p|krem peynir|=2705762
+hellim|Kızarmış hellim|2 dilim|60|s|p||=170845
+zeytin|Zeytin|5 adet|20||k|siyah zeytin|KAL 40 0.3 0.6
+yzeytin|Yeşil zeytin|5 adet|20||k||=2710089
+bal|Bal|1 tatlı kaşığı|8||k||=169640
+recel|Reçel|1 tatlı kaşığı|8||k||=2710301
+pekmez|Pekmez|1 yemek kaşığı|20||k||=168820
+tahin|Tahin pekmez|1 yemek kaşığı|18|m|k||tahin 8, pekmez 10
+fistikezme|Fıstık ezmesi|1 yemek kaşığı|16|k|k||=2707537
+findikkrema|Kakaolu fındık kreması|1 yemek kaşığı|20|ks|k|nutella|seker 11, findik 3, yag 4.5, kakao 1.5, sut 1
+tereyag|Tereyağı|1 tatlı kaşığı|5|s|k||=173410
+yulaf|Sütlü yulaf|1 kase|250|sg+|k|yulaf lapasi|yulafkuru 40, sut 180
+granola|Granola|1 kase (50 g)|50|gk|k|musli|=2708461
+gevrek|Mısır gevreği (sütsüz)|1 kase (30 g)|30|g|k||=2708453
+yogurt|Yoğurt|1 kase|200|s+|p||=171284
+syogurt|Süzme yoğurt|1 kase|150|s+|p||=171304
+cacik|Cacık|1 kase|250|s+|p||yogurt 130, salatalik 70, yag 2
+haydari|Haydari|3 yemek kaşığı|75|s|m||suzme 65, beyazpeynir 8, yag 2
+ayran|Ayran|1 bardak|200|s|i||yogurt 110
+sut|Süt|1 bardak|200|s|i||=171265
+yagsizsut|Yağsız süt|1 bardak|200|s|i||=171269
+kefir|Kefir|1 bardak|200|s|i||=2705394
+coban|Çoban salata|1 kase|200|+|m||domates 90, salatalik 70, biber 20, sogan 20, maydanoz 5, yag 6
+yesil|Mevsim salata|1 kase|150|+|m|yesil salata|marul 70, domates 40, salatalik 25, havuc 15, yag 6
+gavurdagi|Gavurdağı salatası|1 kase|180|k|m||domates 110, sogan 20, biber 20, maydanoz 8, ceviz 14, yag 6
+roka|Roka salatası|1 kase|100|+|m||roka 60, domates 40, limon 5, yag 6
+tonsalata|Ton balıklı salata|1 kase|280|b+|m||marul 90, domates 60, salatalik 30, tonsu 80, misir 20, yag 6
+tavuksalata|Tavuklu salata|1 kase|280|t+|m|izgara tavuk salata|marul 100, domates 60, salatalik 30, tavukpismis 90, yag 7
+sezar|Sezar salata|1 kase|270|tgsy|m||marul 110, tavukpismis 80, ekmek 20, kasar 12, mayonez 20
+russalata|Rus salatası|3 yemek kaşığı|100|y|m||patates 40, havuc 15, bezelye 20, mayonez 20
+piyaz|Piyaz|1 tabak|200|ly+|m||fasulye 42, yumurta 25, sogan 20, domates 25, maydanoz 5, yag 9
+humus|Humus|3 yemek kaşığı|75|lm|m||=172454
+babagannus|Közlenmiş patlıcan salatası|1 porsiyon|120|+|m|patlican salatasi,babagannus|patlican 150, biber 15, limon 5, yag 7
+turpsal|Pancar salatası|1 porsiyon|120|+|m||turp 100, yag 2
+falafel|Falafel|4 adet|70|l|m||=172455
+tursu|Turşu|1 porsiyon|50||m||=2710097
+elma|Elma|1 orta boy|180|+|y||=171688
+muz|Muz|1 adet (soyulmuş)|118|+|y||=173944
+portakal|Portakal|1 adet (soyulmuş)|140|+|y||=746771
+mandalina|Mandalina|2 adet (soyulmuş)|150|+|y||=169105
+greyfurt|Greyfurt|yarım|130|+|y||=2709165
+armut|Armut|1 adet|175|+|y||=169118
+ayva|Ayva|yarım|100|+|y||=168163
+karpuz|Karpuz|1 dilim (kabuksuz)|280||y||=167765
+kavun|Kavun|1 dilim (kabuksuz)|200||y||=169092
+uzum|Üzüm|1 kase|130||y||=2709237
+cilek|Çilek|1 kase|150|+|y||=167762
+kiraz|Kiraz|1 kase|140|+|y||=171719
+seftali|Şeftali|1 adet|150|+|y||=169928
+nektarin|Nektarin|1 adet|140|+|y||=169914
+tkayisi|Taze kayısı|3 adet|105|+|y||=171697
+erik|Erik|3 adet|150|+|y||=169949
+tincir|Taze incir|2 adet|100|+|y||=173021
+nar|Nar taneleri|1 kase|100|+|y||=169134
+kivi|Kivi|1 adet|70|+|y||=168153
+hurmatrabzon|Trabzon hurması|1 adet|170|+|y||=169941
+ananas|Ananas|2 dilim|120|+|y||=169124
+mango|Mango|yarım|120|+|y||=169910
+avokado|Avokado|yarım|75|+|y||=171705
+dut|Dut|1 kase|140|+|y||=169913
+ybanmersini|Yaban mersini|1 kase|100|+|y||=171711
+ahududu|Ahududu|1 kase|100|+|y||=167755
+kayisi|Kuru kayısı|4 adet|30|+|n||=173941
+kincir|Kuru incir|2 adet|35|+|n||=174665
+hurma|Hurma|2 adet|45|+|n||=168191
+kuzum|Kuru üzüm|1 avuç|30||n||=2709212
+kerik|Kuru erik|4 adet|38|+|n||=168162
+ceviz|Ceviz|3 tam|20|k|n||=170187
+badem|Badem|10 adet|12|k|n||=170567
+findik|Fındık|15 adet|16|k|n||=170581
+antep|Antep fıstığı|1 avuç (iç)|28|k|n||=170184
+kaju|Kaju|1 avuç|28|k|n||=2707497
+yerfistik|Yer fıstığı|1 avuç|28|k|n||=2707516
+kabakcek|Kabak çekirdeği|1 avuç (iç)|28||n||=170557
+cekirdek|Ay çekirdeği|1 avuç (iç)|28||n||=170563
+leblebi|Leblebi|1 avuç|30|l+|n||nohut 30
+kestane|Kestane (kebap)|6 adet|60|+|n||=170190
+misir|Haşlanmış mısır|1 koçan|120|+|n|misir|=169999
+patlamis|Patlamış mısır|1 kase|20||n||=2708216
+cips|Cips|1 küçük paket|50||n||=2709422
+baklava|Baklava|2 dilim|90|gks|d||=2708044
+sutlac|Sütlaç|1 kase|200|s|d|firin sutlac|sut 170, pirinc 14, seker 24, nisasta 3
+kazandibi|Kazandibi|1 dilim|150|s|d||sut 140, seker 25, nisasta 8, pirinc 5
+muhallebi|Muhallebi|1 kase|180|s|d||sut 160, seker 22, nisasta 12
+puding|Çikolatalı puding|1 kase|180|sg|d||sut 160, seker 20, un 8, kakao 5
+kunefe|Künefe|1 porsiyon|200|gsk|d||yufka 70, tereyag 16, mozzarella 50, seker 45, antep 5
+asure|Aşure|1 kase|220|glk|d||bulgur 18, nohut 6, fasulye 5, seker 25, kayisi 8, uzumkuru 8, ceviz 6, incir 6
+revani|Revani|1 dilim|120|gsy|d||irmik 25, un 10, yumurta 18, yogurt 12, seker 38, yag 8
+sekerpare|Şekerpare|2 adet|100|gsyk|d||un 28, irmik 8, tereyag 16, yumurta 5, seker 32, findik 2
+lokma|Lokma|5 adet|100|g|d|tulumba|un 32, seker 32, yag 14
+irmikhelva|İrmik helvası|1 porsiyon|120|gs|d||irmik 35, tereyag 14, seker 28, sut 50
+unhelva|Un helvası|1 porsiyon|80|gs|d||un 28, tereyag 18, seker 24
+helva|Tahin helvası|1 dilim|40|m|d||tahin 20, seker 20
+lokum|Lokum|3 adet|45||d||seker 36, nisasta 5
+kabaktatli|Kabak tatlısı|1 porsiyon|180|k|d||balkabagi 200, seker 45, ceviz 8
+ayvatatli|Ayva tatlısı|1 adet|180|s|d||ayvacig 130, seker 45, krema 15
+trilece|Trileçe|1 dilim|150|gsy|d||un 18, yumurta 28, seker 28, sut 60, krema 15
+cheesecake|Cheesecake|1 dilim|120|gsy|d||=2707863
+dondurma|Dondurma|2 top|100|s|d||=167575
+cikolata|Sütlü çikolata|1 porsiyon|30|sk|d||=167587
+bitter|Bitter çikolata|3 kare|25|sk|d||=170273
+biskuvi|Bisküvi|4 adet|28|g|d||=2707981
+kurabiye|Un kurabiyesi|2 adet|50|gs|d|kurabiye|un 24, tereyag 14, seker 11
+kek|Kek|1 dilim|80|gsy|d|sade kek|un 26, seker 20, yumurta 14, yag 9, sut 9
+brownie|Brownie|1 dilim|80|gsyk|d|islak kek|un 13, seker 24, yumurta 14, tereyag 12, cikolata 12, kakao 4
+kruvasan|Kruvasan|1 adet|60|gsy|k||=2707678
+donut|Donut|1 adet|60|gsy|d||=2708062
+seker|Küp şeker|2 adet|6||i||=169655
+latte|Sütlü kahve|1 orta boy|350|sw|i|latte|=2710386
+cappuccino|Cappuccino|1 orta boy|300|sw|i||=2710472
+kola|Kola|1 kutu (330 ml)|340|w|i||KAL 139 0 0
+gazoz|Gazoz|1 şişe (250 ml)|257|w|i||KAL 100 0 0
+msuyu|Hazır meyve suyu|1 bardak|200|w|i||KAL 100 0 0
+psuyu|Taze portakal suyu|1 bardak|240|w|i||=169098
+icecay|Soğuk çay (şekerli)|1 bardak (250 ml)|250|w|i|ice tea|=2710527
+limonata|Limonata|1 bardak|250|w|i||=2710570
+enerji|Enerji içeceği|1 kutu (250 ml)|260|w|i||=2710756
+smoothie|Muzlu süt|1 bardak|280|sw|i|muzlu smoothie|sut 200, muzcig 80
+salep|Salep|1 fincan|200|sw|i||sut 190, seker 16, nisasta 4
+sicakcik|Sıcak çikolata|1 fincan|220|sw|i||sut 200, seker 14, kakao 7
+bira|Bira|1 şişe (500 ml)|500|w|i||=168746
+sarap|Şarap|1 kadeh|150|w|i||=173190
+raki|Rakı|1 duble|90|w|i||KAL 200 0 0
+hamburger|Hamburger|1 adet|200|eg|h||=2706920
+tavukburger|Tavuk burger|1 adet|200|tg|h|tavuk hamburger|=2707000
+pizza|Pizza|2 dilim|210|gs|h|karisik pizza|=2708622
+sosisli|Sosisli sandviç|1 adet|150|eg|h||sosis 55, ekmek 65, mayonez 5, salca 5
+sandvic|Ton balıklı sandviç|1 adet|200|bg|h||ekmek 90, tonsu 70, mayonez 12, marul 15
