@@ -169,6 +169,22 @@ kefir|Kefir|1 bardak|200|s|i||=2705394
 coban|Çoban salata|1 kase|200|+|m||domates 90, salatalik 70, biber 20, sogan 20, maydanoz 5, yag 6
 yesil|Mevsim salata|1 kase|150|+|m|yesil salata|marul 70, domates 40, salatalik 25, havuc 15, yag 6
 gavurdagi|Gavurdağı salatası|1 kase|180|k|m||domates 110, sogan 20, biber 20, maydanoz 8, ceviz 14, yag 6
+sogus|Domates salatalık söğüş (yağsız)|1 tabak|200|+|m|yagsiz salata|domates 100, salatalik 100
+yyesil|Yağsız yeşil salata|1 kase|145|+|m|yagsiz mevsim salata|marul 70, domates 40, salatalik 25, havuc 10
+yumsalata|Yumurtalı salata|1 kase (2 yumurta)|295|y+|m|haslanmis yumurtali salata|marul 90, domates 60, salatalik 40, yumurta 100, yag 6
+peysalata|Beyaz peynirli salata|1 kase|225|s+|m|peynirli salata,akdeniz salatasi|marul 60, domates 70, salatalik 50, beyazpeynir 40, yag 6
+hellimsalata|Hellimli salata|1 kase|245|s+|m||marul 90, domates 60, salatalik 30, mozzarella 60, yag 6
+mercsalata|Yeşil mercimek salatası|1 kase|220|l+|m|mercimek salatasi|mercimekpismis 130, domates 40, sogan 15, biber 20, maydanoz 8, yag 7
+nohutsalata|Nohut salatası|1 kase|220|l+|m||nohutpismis 130, domates 40, sogan 15, biber 20, maydanoz 8, yag 7
+kinoasalata|Kinoalı salata|1 kase|240|+|m||kinoapismis 100, marul 50, domates 50, salatalik 30, limon 5, yag 7
+avosalata|Avokadolu salata|1 kase|245|+|m||marul 80, domates 50, salatalik 35, avokado 75, yag 4
+semizsalata|Yoğurtlu semizotu|1 kase|205|s+|m|semizotu salatasi|semizotu 100, yogurt 100, yag 4
+havucsalata|Yoğurtlu havuç|1 porsiyon|155|s+|m|havuc salatasi,havuc tarator|havuc 90, yogurt 60, yag 6
+lahsalata|Lahana salatası|1 kase|155|+|m|kirmizi lahana salatasi|kirmizilahana 60, lahana 60, havuc 30, yag 6
+patsalata|Patates salatası|1 tabak|215||m||patates 180, sogan 20, maydanoz 6, yag 8
+makarnasalata|Makarna salatası|1 kase|190|gsy|m||makarna 35, yogurt 50, mayonez 12, misir 20, havuc 15
+zyag|Zeytinyağı (salata sosu)|1 yemek kaşığı|14||m|zeytinyagi,salata yagi|=171413
+nareksi|Nar ekşisi|1 yemek kaşığı|18||m|nar eksili sos|KAL 50 0 0
 roka|Roka salatası|1 kase|100|+|m||roka 60, domates 40, limon 5, yag 6
 tonsalata|Ton balıklı salata|1 kase|280|b+|m||marul 90, domates 60, salatalik 30, tonsu 80, misir 20, yag 6
 tavuksalata|Tavuklu salata|1 kase|280|t+|m|izgara tavuk salata|marul 100, domates 60, salatalik 30, tavukpismis 90, yag 7
